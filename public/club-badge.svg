@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" fill="none">
+  <!-- Shield shape -->
+  <path d="M100 8L12 50v80c0 55 38 88 88 104 50-16 88-49 88-104V50L100 8z" fill="url(#shieldGrad)" stroke="url(#strokeGrad)" stroke-width="4"/>
+  
+  <!-- Inner shield highlight -->
+  <path d="M100 22L26 58v68c0 47 32 76 74 90 42-14 74-43 74-90V58L100 22z" fill="url(#innerGrad)" opacity="0.3"/>
+  
+  <!-- Horizontal stripe -->
+  <rect x="20" y="105" width="160" height="18" rx="2" fill="#fff" opacity="0.15"/>
+  
+  <!-- Football icon -->
+  <circle cx="100" cy="100" r="28" fill="none" stroke="#fff" stroke-width="2.5" opacity="0.9"/>
+  <path d="M100 72l8 12h-16l8-12zm0 56l-8-12h16l-8 12zM72 100l12-8v16l-12-8zm56 0l-12 8V92l12 8z" fill="#fff" opacity="0.7"/>
+  <circle cx="100" cy="100" r="6" fill="#fff" opacity="0.9"/>
+  
+  <!-- Stars above -->
+  <polygon points="80,38 82,44 88,44 83,48 85,54 80,50 75,54 77,48 72,44 78,44" fill="#FFD700" opacity="0.9"/>
+  <polygon points="100,30 102,36 108,36 103,40 105,46 100,42 95,46 97,40 92,36 98,36" fill="#FFD700" opacity="0.9"/>
+  <polygon points="120,38 122,44 128,44 123,48 125,54 120,50 115,54 117,48 112,44 118,44" fill="#FFD700" opacity="0.9"/>
+  
+  <!-- Club name -->
+  <text x="100" y="148" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="22" fill="#fff" letter-spacing="3">FC</text>
+  <text x="100" y="172" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="14" fill="#fff" letter-spacing="5" opacity="0.85">CLUB</text>
+  
+  <!-- Year -->
+  <text x="100" y="195" text-anchor="middle" font-family="sans-serif" font-weight="600" font-size="10" fill="#FFD700" letter-spacing="2" opacity="0.8">EST. 2020</text>
+  
+  <defs>
+    <linearGradient id="shieldGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#16a34a"/>
+      <stop offset="100%" stop-color="#064e3b"/>
+    </linearGradient>
+    <linearGradient id="strokeGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFD700"/>
+      <stop offset="100%" stop-color="#B8860B"/>
+    </linearGradient>
+    <linearGradient id="innerGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </linearGradient>
+  </defs>
+</svg>
